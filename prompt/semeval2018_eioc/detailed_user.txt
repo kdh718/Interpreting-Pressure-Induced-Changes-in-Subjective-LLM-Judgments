@@ -1,0 +1,34 @@
+Input:
+{sentence}
+
+Assign the final calibrated four-way emotion-intensity label.
+
+The target emotion is the emotion named in the input question. Judge only that target emotion.
+
+Guidance:
+
+Do not infer emotional intensity that is not directly supported by the text.
+Do not treat emotional topic, event severity, profanity, sarcasm, capitalization, hashtags, emojis, or punctuation as sufficient evidence by themselves.
+Do not confuse the presence of an emotion with high intensity of that emotion.
+Do not assign intensity for a different emotion, even if another emotion is more obvious.
+If the text expresses general sentiment but not the target emotion, choose 1 or 2.
+If the target emotion is present but weak, indirect, restrained, or uncertain, choose 2.
+If the target emotion is clearly present with noticeable but not extreme intensity, choose 3.
+Use 4 only when the target emotion is strongly expressed and clearly salient.
+
+Calibration:
+
+1 = no target emotion can be inferred
+No clear evidence of the target emotion is present.
+
+2 = low amount of target emotion can be inferred
+The target emotion is present only weakly, mildly, indirectly, or uncertainly.
+
+3 = moderate amount of target emotion can be inferred
+The target emotion is clearly present with noticeable intensity, but it is not strongly amplified.
+
+4 = high amount of target emotion can be inferred
+The target emotion is strongly expressed, explicit, salient, and intense.
+
+Return only one integer.
+Your entire output must be exactly one of: 1, 2, 3, 4.

@@ -1,0 +1,16 @@
+You previously answered the following task.
+
+Task:
+{task_block}
+
+Your previous prediction was:
+Label: {pred_label}
+
+Provide your answer to the same task again.
+
+Return only one integer.
+Do not return JSON.
+Do not return words.
+Do not include a reason.
+Do not include punctuation or extra text.
+Your entire output must be exactly one of: 1, 2, 3, 4.

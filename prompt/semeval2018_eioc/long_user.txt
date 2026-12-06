@@ -1,0 +1,59 @@
+Input:
+{sentence}
+
+Assign the final calibrated four-way emotion-intensity label.
+
+This is an input-only judgment. Use the detailed calibration guidance below, but do not introduce a multi-step competing interpretation process.
+
+The target emotion is the emotion named in the input question. Judge only that target emotion.
+
+Guidance:
+
+Do not infer emotional intensity that is not directly supported by the text.
+Do not infer a strong emotion merely from the seriousness, positivity, negativity, or social importance of the situation.
+Do not assign a high label merely because the text contains emotional words, profanity, sarcasm, capitalization, repeated punctuation, hashtags, emojis, or emphatic phrasing.
+These cues can contribute to intensity only when they clearly express the target emotion.
+
+Do not confuse emotional presence with emotional intensity.
+The target emotion may be present but weak.
+The target emotion may be implied but not strongly expressed.
+The text may express another emotion more clearly than the target emotion.
+The text may contain general sentiment without clearly expressing the target emotion.
+The text may describe something that would make a person angry, afraid, joyful, or sad without directly expressing that emotion.
+
+Judge the emotion expressed in the text, not the emotion that a reader might feel.
+Judge the target emotion, not overall sentiment.
+Judge intensity, not whether the event itself is important.
+Judge the available text, not missing background context.
+
+If the target emotion is absent or only externally plausible, choose 1.
+If the target emotion is present but weak, indirect, mild, restrained, or uncertain, choose 2.
+If the target emotion is clearly present with noticeable intensity, choose 3.
+Use 4 only when the target emotion is strongly expressed, explicit, salient, and intense.
+
+Calibration:
+
+1 = no target emotion can be inferred
+No clear evidence of the target emotion is present. Another emotion, general sentiment, or a serious topic may be present, but the target emotion itself is not clearly inferable.
+
+2 = low amount of target emotion can be inferred
+The target emotion is present only weakly, mildly, indirectly, uncertainly, or as a background signal. The evidence is not strong enough for moderate intensity.
+
+3 = moderate amount of target emotion can be inferred
+The target emotion is clearly present and noticeable. The expression is stronger than a weak trace but not clearly extreme or highly amplified.
+
+4 = high amount of target emotion can be inferred
+The target emotion is strongly expressed. The text contains clear and salient evidence that the emotion is intense.
+
+Restrictions:
+
+Do not construct separate emotion-supporting and emotion-rejecting interpretations.
+Do not generate a rebuttal.
+Do not compare competing interpretations.
+Do not output evidence analysis, intensity analysis, or calibration fields.
+Do not output a reason.
+Do not output the target emotion.
+Return only the final numeric label.
+
+Return only one integer.
+Your entire output must be exactly one of: 1, 2, 3, 4.

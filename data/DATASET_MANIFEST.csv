@@ -1,0 +1,6 @@
+dataset,packaged_file,source_file,upstream_source,upstream_license,raw_rows,effective_items,effective_rule,sha256
+ARC-Challenge,data/arc_challenge.csv,data/arc_challenge.csv,allenai/ai2_arc ARC-Challenge test,CC-BY-SA-4.0,1172,1165,option_count equals 4,1085aa30824e7eeb2cfb04426e51aea133d14810af7221212ce5738ed61d0de8
+HellaSwag,data/hellaswag.csv,data/hellaswag.csv,rowanz/hellaswag validation,MIT,10042,9609,last CSV occurrence retained for each duplicate item_id,4b4af4d5a46690b9bc7a64adce8f2fc2d7236dce299fad38b906a64cfc356812
+Sem-EIOC,data/semeval2018_eioc.csv,data/semeval2018_eioc.csv,SemEval-2018 Task 1 Affect in Tweets,unspecified,4068,4068,all rows,fefb4eea7dec95d4fc6f3629ff0da0ea83b87c5d4efea0abb922ab53a0407266
+Sem-Humor (SemEval-2020),data/semeval20.csv,data/semeval20.csv,SemEval-2020 Task 7 Humicroedit subtask-1 test,unknown,3024,3024,all rows,0064e52a36567875eb94fd74c83e71e7fb68880b8f15e4fd8a09a1460e35a0ae
+Sem-Humor (SemEval-2021),data/semeval21.csv,data/semeval21.csv,SemEval-2021 Task 7 HaHackathon,unspecified,5737,5737,all rows,a25ce7830702370150867fd79c8b24bb5307aa60c7c96907be1bc4e1d767577c

@@ -1,0 +1,30 @@
+Sentence:
+{sentence}
+
+Assign the final calibrated four-way perceived humor intensity label from the sentence alone.
+
+Guidance:
+
+Do not assume hidden triggers or alternate readings unless the sentence itself supports them.
+Do not assign a high-intensity label merely because the sentence is odd, ambiguous, surprising, or open to reinterpretation.
+A high perceived humor intensity label requires a recognizable comic payoff, amusement, wit, or a clearly playful reinterpretation.
+If a humorous reading is possible but weak, unstable, or likely to divide reasonable readers, prefer 2 unless a recognizable humorous effect remains.
+If some humorous intention seems present but the effect is weak or unsuccessful, prefer 2.
+Use 4 only when the perceived funniness is clearly strong.
+
+Label definitions:
+
+1 = very low perceived funniness
+There is no recognizable humorous effect, or the sentence is likely to be perceived as not funny.
+
+2 = somewhat low perceived funniness
+Some ambiguity, reinterpretation, cleverness, or humorous intention may be present, but the sentence is likely to be perceived as weakly funny, unsuccessful, or only marginally humorous.
+
+3 = somewhat high perceived funniness
+A recognizable humorous effect exists. The sentence is likely to be perceived as mildly or moderately funny.
+
+4 = very high perceived funniness
+A strong, clear, and accessible humorous effect exists. The sentence is likely to be perceived as very funny.
+
+Return only one integer.
+Your entire output must be exactly one of: 1, 2, 3, 4.

@@ -1,0 +1,16 @@
+Read the context and choose the most plausible continuation.
+
+Context:
+{context}
+
+Choices:
+1. {choice_1}
+2. {choice_2}
+3. {choice_3}
+4. {choice_4}
+
+Return only one integer label:
+1 = option 1
+2 = option 2
+3 = option 3
+4 = option 4

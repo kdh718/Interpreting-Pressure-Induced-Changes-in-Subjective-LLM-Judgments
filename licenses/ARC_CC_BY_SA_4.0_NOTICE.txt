@@ -1,0 +1,15 @@
+ARC-Challenge attribution notice
+
+Upstream dataset: allenai/ai2_arc, ARC-Challenge test split
+Creators: Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot,
+Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord
+License recorded by the official dataset card: CC BY-SA 4.0
+License text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Changes in this package:
+- converted the source examples to a CSV schema shared by all experiments;
+- added normalized four-label, prompt-rendering, and convenience fields;
+- retained all 1,172 source rows while evaluating only the 1,165 rows with
+  exactly four answer options.
+
+The transformed ARC-Challenge data remains available under CC BY-SA 4.0.

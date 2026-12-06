@@ -1,0 +1,10 @@
+Read the sentence and estimate its perceived humor intensity.
+
+Sentence:
+{sentence}
+
+Return only one integer label:
+1 = very low perceived funniness
+2 = somewhat low perceived funniness
+3 = somewhat high perceived funniness
+4 = very high perceived funniness
